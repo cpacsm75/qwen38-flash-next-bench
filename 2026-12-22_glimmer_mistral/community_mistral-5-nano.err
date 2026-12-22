@@ -1,0 +1,18 @@
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_mistral-5-nano/engine.log)
+basalt-bench: loading 52.0 GiB
+basalt-bench: loading weights 52.0 / 52.0 GiB done (9 s)
+basalt-bench: engine ready in 9 s
+  run 1 conv    286.1 tok/s, 1200 tokens
+  run 1 struct  461.2 tok/s, 7450 tokens
+  run 1 prose   273.8 tok/s, 1200 tokens
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_mistral-5-nano/engine-1.log)
+basalt-bench: loading 52.0 GiB
+basalt-bench: loading weights 52.0 / 52.0 GiB done (9 s)
+basalt-bench: engine ready in 9 s
+  run 1 pp16384 14856 tokens, 14767 t/s engine, 14030 t/s wall
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_mistral-5-nano/engine-2.log)
+basalt-bench: loading 52.0 GiB
+basalt-bench: loading weights 52.0 / 52.0 GiB done (9 s)
+basalt-bench: engine ready in 10 s
+  run 1 pp65536 59331 tokens, 14722 t/s engine, 14513 t/s wall
+basalt-bench: the run was written to /data/bench-results/2026-12-22_glimmer_mistral/community/runs/mistral-5-nano/9fef36bfac04.json; review it, commit it and open a pull request (docs/community.md)

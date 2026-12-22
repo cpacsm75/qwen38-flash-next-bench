@@ -1,0 +1,56 @@
+basalt-bench  build a4cfc94f79  power limit 450 W
+
+| test      |   t/s | accept % | draft len |
+| --------- | ----: | -------: | --------: |
+| pp16384   | 11474 |        - |         - |
+| pp65536   |  8426 |        - |         - |
+| tg conv   |   297 |     21.8 |     14.67 |
+| tg struct |  1024 |     95.3 |     14.95 |
+| tg prose  |   202 |     12.7 |     14.87 |
+
+hardware (measured before the engine starts)
+  CPU   AMD Ryzen 7 9800X3D, 8 cores
+  RAM   read 59.6 GB/s
+  GPU   RTX 5090  PCIe 5.0 x16  host-to-device 56.1 GB/s
+
+community-1: prefill 16K 11474.3 t/s (1.4 s), prefill 64K 8426.1 t/s (7.8 s), decode 536.4 t/s (8593 tokens in 16.0 s), each measured cold
+
+COMMUNITY ROW:
+{
+  "submitter": "cpacsm75",
+  "date": "2026-12-22",
+  "commit": "a4cfc94f79",
+  "engine_version": "0.10.0",
+  "preset": "community-1",
+  "model": "Muse-Glimmer-1.5-30B",
+  "gpus": [
+    {
+      "name": "RTX 5090",
+      "vram_gib": 32,
+      "power_w": 450,
+      "pcie": "5.0 x16",
+      "h2d_gbps": 56.1,
+      "sm_mhz": 2595,
+      "mem_mhz": 13801
+    }
+  ],
+  "ram_gib": 184,
+  "cpu": "AMD Ryzen 7 9800X3D, 8 cores",
+  "ram_gbps": 59.6,
+  "os": "Linux",
+  "quant": "NVFP4",
+  "kv": "int8",
+  "prefill_16k_tps": 11474.3,
+  "prefill_64k_tps": 8426.1,
+  "decode_tps": 536.4,
+  "decode_conv_tps": 297.3,
+  "decode_struct_tps": 1023.8,
+  "decode_prose_tps": 202.2,
+  "accept_conv_pct": 21.8,
+  "accept_struct_pct": 95.3,
+  "accept_prose_pct": 12.7,
+  "draft_len_conv": 14.7,
+  "draft_len_struct": 15.0,
+  "draft_len_prose": 14.9,
+  "engine_args": "--gpu 0 --max-context 65742 --kv int8"
+}

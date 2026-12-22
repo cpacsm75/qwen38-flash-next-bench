@@ -1,0 +1,18 @@
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_muse-glimmer-1.5/engine.log)
+basalt-bench: loading 16.3 GiB
+basalt-bench: loading weights 16.3 / 16.3 GiB done (3 s)
+basalt-bench: engine ready in 3 s
+  run 1 conv    272.2 tok/s, 1189 tokens
+  run 1 struct  1045.3 tok/s, 6175 tokens
+  run 1 prose   195.3 tok/s, 996 tokens
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_muse-glimmer-1.5/engine-1.log)
+basalt-bench: loading 16.3 GiB
+basalt-bench: loading weights 16.3 / 16.3 GiB done (3 s)
+basalt-bench: engine ready in 3 s
+  run 1 pp16384 16546 tokens, 11538 t/s engine, 11426 t/s wall
+basalt-bench: starting /data/basalt/basalt-v0.10.0-linux-x64/bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/community_logs_muse-glimmer-1.5/engine-2.log)
+basalt-bench: loading 16.3 GiB
+basalt-bench: loading weights 16.3 / 16.3 GiB done (3 s)
+basalt-bench: engine ready in 3 s
+  run 1 pp65536 65698 tokens, 8463 t/s engine, 8443 t/s wall
+basalt-bench: the run was written to /data/bench-results/2026-12-22_glimmer_mistral/community/runs/muse-glimmer-1.5-30b/d1f87c436747.json; review it, commit it and open a pull request (docs/community.md)

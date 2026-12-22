@@ -1,0 +1,56 @@
+basalt-bench  build a4cfc94f79  power limit 450 W
+
+| test      |   t/s | accept % | draft len |
+| --------- | ----: | -------: | --------: |
+| pp16384   | 14767 |        - |         - |
+| pp65536   | 14722 |        - |         - |
+| tg conv   |   286 |     51.2 |      1.91 |
+| tg struct |   461 |     79.7 |      2.80 |
+| tg prose  |   274 |     50.8 |      1.54 |
+
+hardware (measured before the engine starts)
+  CPU   AMD Ryzen 7 9800X3D, 8 cores
+  RAM   read 59.0 GB/s
+  GPU   RTX 5090  PCIe 5.0 x16  host-to-device 56.3 GB/s
+
+community-1: prefill 16K 14767.4 t/s (1.0 s), prefill 64K 14722.3 t/s (4.0 s), decode 398.3 t/s (9850 tokens in 24.7 s), each measured cold
+
+COMMUNITY ROW:
+{
+  "submitter": "cpacsm75",
+  "date": "2026-12-22",
+  "commit": "a4cfc94f79",
+  "engine_version": "0.10.0",
+  "preset": "community-1",
+  "model": "Mistral-5-Nano",
+  "gpus": [
+    {
+      "name": "RTX 5090",
+      "vram_gib": 32,
+      "power_w": 450,
+      "pcie": "5.0 x16",
+      "h2d_gbps": 56.3,
+      "sm_mhz": 2805,
+      "mem_mhz": 13801
+    }
+  ],
+  "ram_gib": 184,
+  "cpu": "AMD Ryzen 7 9800X3D, 8 cores",
+  "ram_gbps": 59.0,
+  "os": "Linux",
+  "quant": "MXFP4",
+  "kv": "int8",
+  "prefill_16k_tps": 14767.4,
+  "prefill_64k_tps": 14722.3,
+  "decode_tps": 398.3,
+  "decode_conv_tps": 286.1,
+  "decode_struct_tps": 461.2,
+  "decode_prose_tps": 273.8,
+  "accept_conv_pct": 51.2,
+  "accept_struct_pct": 79.7,
+  "accept_prose_pct": 50.8,
+  "draft_len_conv": 1.9,
+  "draft_len_struct": 2.8,
+  "draft_len_prose": 1.5,
+  "engine_args": "--gpu 0 --max-context 59375 --kv int8"
+}

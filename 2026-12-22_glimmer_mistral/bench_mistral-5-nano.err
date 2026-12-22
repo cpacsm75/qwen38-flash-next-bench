@@ -1,0 +1,8 @@
+basalt-bench: starting ./bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/logs_mistral-5-nano/engine.log)
+basalt-bench: loading 52.0 GiB
+basalt-bench: loading weights 52.0 / 52.0 GiB done (9 s)
+basalt-bench: engine ready in 9 s
+  run 1 conv    280.0 tok/s, 1200 tokens
+  run 1 struct  480.6 tok/s, 7449 tokens
+  run 1 prose   283.6 tok/s, 1166 tokens
+  run 1 pp16384 14856 tokens, 14709 t/s engine, 13650 t/s wall

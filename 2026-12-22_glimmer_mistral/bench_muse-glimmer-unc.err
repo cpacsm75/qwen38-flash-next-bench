@@ -1,0 +1,8 @@
+basalt-bench: starting ./bin/basalt (log: /data/bench-results/2026-12-22_glimmer_mistral/logs_muse-glimmer-unc/engine.log)
+basalt-bench: loading 16.3 GiB
+basalt-bench: loading weights 16.3 / 16.3 GiB done (3 s)
+basalt-bench: engine ready in 3 s
+  run 1 conv    288.5 tok/s, 1196 tokens
+  run 1 struct  1050.3 tok/s, 6159 tokens
+  run 1 prose   205.8 tok/s, 1111 tokens
+  run 1 pp16384 16546 tokens, 11587 t/s engine, 11470 t/s wall
