@@ -1,0 +1,24 @@
+basalt-bench: starting /data/basalt/basalt-v0.12.0-linux-x64/bin/basalt (log: /home/cpacsm/.hermes/cache/scratch/basalt-bench-20783/engine.log)
+basalt-bench: engine: warning: model 78.8 GiB, free VRAM + RAM 29.7 GiB: the rest is read from the SSD while generating (slow)
+basalt-bench: engine: RAM ran out loading (1002 MiB free); the resident copy is only 0 MiB, so something else is holding the memory (other programs, or file pages read while loading)
+basalt-bench: error: the engine exited before READY
+  basalt: error: RAM ran out loading (1002 MiB free); the resident copy is only 0 MiB, so something else is holding the memory (other programs, or file pages read while loading) (engine log: /home/cpacsm/.hermes/cache/scratch/basalt-bench-20783/engine.log)
+basalt-bench: starting /data/basalt/basalt-v0.12.0-linux-x64/bin/basalt (log: /tmp/basalt-bench-20910/engine.log)
+basalt-bench: loading 98.7 GiB
+basalt-bench: loading 88.0 / 98.7 GiB (89%)
+basalt-bench: loading weights 98.7 / 98.7 GiB done (13 s)
+basalt-bench: engine: warning: prefill gemm: no one algorithm for a 320 x 10240 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+basalt-bench: engine: warning: prefill gemm: no one algorithm for a 640 x 2560 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+basalt-bench: engine ready in 18 s
+  run 1 conv    126.4 tok/s, 1200 tokens
+  run 1 struct  117.3 tok/s, 7230 tokens
+  run 1 prose   144.7 tok/s, 1200 tokens
+  run 1 pp16384 16676 tokens, 8956 t/s engine, 8253 t/s wall
+basalt-bench  build 09a63c2896  power limit 400 W
+
+| test      |  t/s | accept % | draft len |
+| --------- | ---: | -------: | --------: |
+| pp16384   | 8956 |        - |         - |
+| tg conv   |  126 |     48.3 |      2.92 |
+| tg struct |  117 |     37.0 |      2.87 |
+| tg prose  |  145 |     36.4 |      2.03 |

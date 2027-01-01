@@ -1,0 +1,19 @@
+basalt-bench: starting /data/basalt/basalt-v0.12.0-linux-x64/bin/basalt (log: /tmp/basalt-bench-21717/engine.log)
+basalt-bench: loading 97.1 GiB
+basalt-bench: loading 86.4 / 97.1 GiB (89%)
+basalt-bench: loading weights 97.1 / 97.1 GiB done (13 s)
+basalt-bench: engine: warning: prefill gemm: no one algorithm for a 320 x 10240 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+basalt-bench: engine: warning: prefill gemm: no one algorithm for a 640 x 2560 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+basalt-bench: engine ready in 18 s
+  run 1 conv    134.0 tok/s, 1200 tokens
+  run 1 struct  116.9 tok/s, 7230 tokens
+  run 1 prose   145.5 tok/s, 1200 tokens
+  run 1 pp16384 16676 tokens, 8990 t/s engine, 8310 t/s wall
+basalt-bench  build 09a63c2896  power limit 400 W
+
+| test      |  t/s | accept % | draft len |
+| --------- | ---: | -------: | --------: |
+| pp16384   | 8990 |        - |         - |
+| tg conv   |  134 |     45.1 |      3.06 |
+| tg struct |  117 |     35.7 |      2.80 |
+| tg prose  |  145 |     39.5 |      1.88 |

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "alias": "agnes-3.1-pro",
+      "model": "/data/models/agnes-3.1-pro/Agnes-3.1-Pro-NVFP4.basalt",
+      "gpu": "0",
+      "kv": "int8",
+      "expert-profile": "/data/models/agnes-3.1-pro/qwen4exp-56x512.prof",
+      "expert-profile-save": "/data/models/agnes-3.1-pro/qwen4exp-56x512.local.prof",
+      "ple-io": "direct",
+      "max-context": 262144,
+      "max-running": 1,
+      "vision": "dynamic",
+      "vram-reserve-mib": 512,
+      "ram-reserve-mib": 1536,
+      "checkpoint-pool-mib": 512,
+      "reasoning-effort": "medium",
+      "spec": 8,
+      "suffix-draft": 4
+    }
+  ],
+  "engine": {
+    "idle-unload": 900,
+    "prompt-cache": 24
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "lazy": true
+  }
+}

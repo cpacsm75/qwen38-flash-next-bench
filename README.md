@@ -6,6 +6,7 @@
 
 | 문서 | 내용 |
 |---|---|
+| [AGNES_2026-01-01.md](AGNES_2026-01-01.md) | **Agnes-3.1-Pro NVFP4 (community)** — v0.12.0, KV nvfp4/int8/fp16 모두 32GB에서 262K full fit, fp16 기본. DQ8 대비 속도·KLD |
 | [BASALT_2026-12-22_MUSE_MISTRAL.md](BASALT_2026-12-22_MUSE_MISTRAL.md) | **0.10.0 글리머·미스트랄 벤치** — Muse-Glimmer 1.5(정품/비검열)·Mistral-5-Nano community-1 행, 글리머 struct 1,045 t/s·미스트랄 prefill 14.7K t/s |
 | [BASALT_2026-11-16_040_ALLPACKS.md](BASALT_2026-11-16_040_ALLPACKS.md) | **0.4.0 전 팩 벤치** — Q8 78/118/93, DQ6_K 251/472/244, DQ8 238/453/237, cgroup 함정 기록 |
 | [BASALT_2026-11-16_040_NVFP4.md](BASALT_2026-11-16_040_NVFP4.md) | **0.4.0 NVFP4 8배 향상** — 0.3.2 대비 decode 약 8배·prefill 약 6배, 싱글 5090이 외부 듀얼 측정치의 2배 |

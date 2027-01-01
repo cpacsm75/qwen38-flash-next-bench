@@ -1,0 +1,12 @@
+basalt-bench: starting the engine for the wikitext KLD gate
+basalt-bench: loading 88.5 GiB
+basalt-bench: loading weights 88.5 / 88.5 GiB done (7 s)
+basalt-bench: engine: warning: prefill gemm: no one algorithm for a 320 x 10240 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+basalt-bench: engine ready in 11 s
+  kld 10/10 chunks, 24 s
+
+kld gate: 10 chunks asked, T=3
+chunks 10  rows 2550
+PPL 1.7029 +/- 0.0526   base PPL 1.7039   ln(PPL/base) -0.00059
+KLD mean 0.08081  median 0.00262  p99 1.2175  max 5.4067
+same top-1 93.92%   mean |dlogp| of the base top-1 0.12105
